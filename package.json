@@ -1,0 +1,7 @@
+{
+  "name": "inline-booking",
+  "version": "1.0.0",
+  "description": "inline.app 搶位 bot(先測試:台茂海底撈;目標:全台島語)",
+  "type": "module",
+  "dependencies": { "playwright": "^1.45.3" }
+}

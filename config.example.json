@@ -1,0 +1,50 @@
+{
+  "targets": [
+    {
+      "id": "haidilao-taimao",
+      "name": "海底撈台茂店",
+      "companyId": "-LamXb5SAQN7JcJfyRKi:inline-live-2a466",
+      "branchId": "-Lc42Jb28JBiMHPAGxYX"
+    },
+    {
+      "id": "shogo-tpei-hanlai",
+      "name": "島語-台北漢來",
+      "companyId": "-NeqTSgDQOAYi30lg4a7:inline-live-3",
+      "branchId": "-NeqTStJZDIBQHEMSDI8"
+    },
+    {
+      "id": "shogo-kh-hanshin",
+      "name": "島語-高雄漢神",
+      "companyId": "-NeqTSgDQOAYi30lg4a7:inline-live-3",
+      "branchId": "-OUYVD5L8af9l-fOxBi5",
+      "target_slots": { "6": 0, "0": 0 }
+    },
+    {
+      "id": "shogo-tao-taimao",
+      "name": "島語-桃園台茂",
+      "companyId": "-NeqTSgDQOAYi30lg4a7:inline-live-3",
+      "branchId": "-OfXjSw3386qiY1yTpOZ"
+    },
+    {
+      "id": "shogo-tc-hanshin",
+      "name": "島語-台中漢神洲際",
+      "companyId": "-NeqTSgDQOAYi30lg4a7:inline-live-3",
+      "branchId": "-OuaB8PT0YWMRAavQhfS"
+    },
+    {
+      "id": "shogo-tpei-tajoo",
+      "name": "島語-台北大巨蛋",
+      "companyId": "-NeqTSgDQOAYi30lg4a7:inline-live-3",
+      "branchId": "-P5B9-w4y3O9dQ3rgq_N"
+    }
+  ],
+  "min_people": 2,
+  "window_days": 60,
+  "radar_interval_sec": 20,
+  "target_slots": { "0": 0, "5": 17, "6": 0 },
+  "webhook_url": "https://discord.com/api/webhooks/<YOUR_WEBHOOK_ID>/<YOUR_WEBHOOK_TOKEN>",
+  "guest": {
+    "name": "<姓名>",
+    "mobile": "<09xx_xxxxx>"
+  }
+}

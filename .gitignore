@@ -1,0 +1,22 @@
+# 只放行「正式可用版本」(monitoring radar);其餘一律不進 git。
+# 被排除的: 實驗/訂位腳本 (book*.mjs / probe*.mjs / px*.mjs / fx*.mjs / explore*.mjs / diag*.mjs /
+#   capprobe / cdp* / ctrl / diningapi / reqheaders / inspect-api ...)、截圖 *.png、*.log、
+#   browser profile profile-*/、執行期 state.json(.bak*)、以及含 secret/PII 的 config.json。
+*
+!.gitignore
+!README.md
+!package.json
+!common.mjs
+!session.mjs
+!radar.mjs
+!config.example.json
+
+# 雙保險: 即使有人改上面的放行清單, 這些敏感/產物也絕不進 git
+config.json
+state.json
+state.json.*
+profile-*
+node_modules
+*.log
+*.png
+smscode.txt
